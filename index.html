@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mondrian Project</title>
+  <style>
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .container {
+      height: 748px;
+      width: 748px;
+      display:grid;
+      grid-template-rows: 414px 130px 155px 20px;
+      grid-template-columns: 320px 198px 153px 50px;
+      gap: 9px;
+      background-color: black;
+    }
+
+    .red{
+      background-color: #E72F24;
+    }
+
+    .top-right-grey {
+      background-color: rgb(218, 214, 214);
+      grid-column: span 3;
+    }
+
+    .middle-left-grey {
+      background-color: rgb(218, 214, 214);
+      grid-row: span 2;
+    }
+
+    .middle-right-grey{
+      background-color: rgb(218, 214, 214);
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+
+    .blue {
+      background-color: #004592;
+    }
+
+    .middle-small-grey {
+      background-color: rgb(218, 214, 214);
+      grid-row: span 2;
+      
+    }
+
+    .bottom-grey {
+      background-color: rgb(218, 214, 214);
+    }
+
+    .yellow {
+      background-color:#F9D01E ;
+    }
+
+    .navy {
+      background-color: black ;
+    }
+  
+    
+  </style>
+</head>
+
+<body>
+   <div class="container">
+    <div class="red"></div>
+    <div class="top-right-grey"></div>
+    <div class="middle-left-grey"></div>
+    <div class="middle-right-grey"></div>
+    <div class="blue"></div>
+    <div class="middle-small-grey"></div>
+    <div class="bottom-grey"></div>
+    <div class="yellow"></div>
+    <div class="navy"></div>
+
+
+   </div>
+</body>
+
+</html>
